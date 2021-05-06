@@ -9,3 +9,8 @@ _Awesome_
 2. I see
 > Indent?
 ***
+
+```python
+if n != 0:
+print ("n is not equal to zero")
+```
